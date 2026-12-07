@@ -1,0 +1,7 @@
+{
+  "name": "chess-tutor",
+  "version": "1.0.0",
+  "description": "Interactive in-browser chess tutor: openings, middlegame tactics, endgames and strategy.",
+  "scripts": { "test": "node tests/validate.js", "start": "python3 -m http.server 8000" },
+  "license": "MIT"
+}

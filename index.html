@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chess Tutor: learn openings, tactics, endgames and strategy</title>
+<meta name="description" content="A free, interactive chess tutor for players above 1000 Elo. Step-by-step lessons with arrows, variations and practice mode.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E♞%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+</head>
+<body>
+<header>♞ Chess<span>Tutor</span></header>
+<main>
+  <nav class="card" id="menu"></nav>
+  <section><div class="board" id="board"></div></section>
+  <aside class="card coach">
+    <div class="elo" id="elo"></div>
+    <div class="txt" id="txt"></div>
+    <div class="chips" id="chips"></div>
+    <div class="prog"><div id="bar"></div></div>
+    <div class="btns"><button class="b" id="prev">◀ Back</button><button class="b go" id="next">Next ▶</button></div>
+    <div class="btns"><button class="b" id="flip">⇅ Flip board</button><button class="b" id="hint" style="display:none">Hint</button><button class="b" id="main" style="display:none">Back to lesson</button></div>
+    <div class="tog"><span>Practice mode: you play the moves</span><button class="b" id="prac" style="flex:none;padding:6px 14px">Off</button></div>
+    <div class="leg"><b style="background:#ff9f1c"></b>move in this line<b style="background:#3b9cff"></b>other option · drag pieces to try your own moves · ← → keys step through</div>
+  </aside>
+</main>
+<script src="js/engine.js"></script>
+<script src="js/lessons.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
